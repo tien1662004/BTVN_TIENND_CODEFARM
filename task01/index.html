@@ -6,10 +6,128 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            height: 100vh;
+            display: flex;
+            font-family: Arial, sans-serif;
+            justify-content: center;
+            background-color: #f5f5f5;
+            align-items: center;
+        }
+
+        .form-section {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-radius: 5px;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+
+        label {
+            display: block;
+        }
+
+        .h1 {
+            width: 262px;
+            height: 52px;
+            gap: 10px;
+        }
+
+        input[type=text] {
+            width: 404px;
+            height: 32px;
+            padding: 12px;
+            margin: 8px 0;
+            display: inline-block;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button[type=submit] {
+            width: 404px;
+            height: 35px;
+            background-color: #3a5b22;
+            color: white;
+            padding: 10px 10px 10px 10px;
+            margin: 8px 0;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .or {
+            text-align: center;
+            text-decoration: line-through;
+            font-size: 24px;
+            color: #ffff;
+
+        }
+
+        .image-section {
+            flex: 1;
+        }
+
+        .image-section img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .social-login {}
+    </style>
 </head>
 
 <body>
-    <p>Lorem ipsum dolor sit amet.</p>
+
+    <div class="container">
+        <div class="form-section">
+            <h1>Get Started Now</h1>
+            <form>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="text" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="text" placeholder="Password" required>
+                </div>
+                <div class="form-group">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">I agree to the terms </label>
+                </div>
+                <button type="submit">Sign up</button>
+                <div class="or">
+                    <label for="">Or</label>
+                </div>
+                <div class="social-login">
+                    <button><img src="https://www.google.com/favicon.ico" alt="Google" width="20"> Sign in with
+                        Google</button>
+                    <button><img src="https://www.apple.com/favicon.ico" alt="Apple" width="20"> Sign in with
+                        Apple</button>
+                </div>
+
+                <div class="login">
+                    Have an account? <a href="#">Sign in</a>
+                </div>
+            </form>
+        </div>
+        <div class="image-section">
+            <img src="./img/c230ffba520fab60716f712257d7f6a7fc48a42f.jpg" alt="">
+        </div>
+    </div>
 </body>
 
 </html>
