@@ -1,0 +1,84 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgb(44, 44, 110);
+    padding: 20px 0;
+    color: #fff;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    box-shadow: 1px 1px 1px rgba(0, 0, 255, 0.4);
+    z-index: 1;
+}
+main{
+    width: 90%;
+    max-width: 800px;
+    margin: 120px auto;
+    position: relative;
+}
+section{
+    margin-bottom: 100px;
+    min-height: 100vh;
+    position: relative;
+}
+.year{
+    position: sticky;
+    top: 50%;
+    transform: translate(-50%);
+    background-color:#007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    font-size: 30px;
+    width: 100px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.overlay{
+    width: 100%;
+    height: calc(100vh - 80px); /* Chiều cao viewport trừ header (80px = padding 20px top + 20px bottom + 40px margin) */
+    background-color:  rgba(255, 255, 255, 0.4);
+    position: fixed;
+    top: 80px;
+    left: 0;
+    z-index: 1; 
+}
+.content{
+    background-color: #fff;
+    padding: 50px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+button{
+    background-color: ghostwhite;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all ease-in-out 0.3s;
+    text-decoration: none;
+    position: fixed;
+    right: 40px;
+    bottom: 40px;
+}
+button:hover{
+    background-color: blue;
+}
+footer {
+    text-align: center;
+    padding: 30px 0;
+    color: #666;
+  }
